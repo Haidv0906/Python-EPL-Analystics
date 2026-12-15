@@ -7,7 +7,7 @@ Dữ liệu về giải đấu Ngoại hạng Anh (NHA) được cập nhật li
 - Trực quan hóa dữ liệu về đội, cầu thủ, cung cấp tính năng so sánh giữa các đội, cầu thủ
 - Cung cấp mô hình dự đoán kết quả trận trận đấu tiếp theo của các đội
 # Phân tích và chọn giải pháp
-- 1.Thu thập, xử lý và điều phối dữ liệu Sử dụng ngôn ngữ lập trình Python: cung cấp các công cụ mạnh mẽ cho việc thu thập và xử lý dữ liệu Thu thập dữ liệu từ các API miễn phí như footballAPI, Fantasy Premier League API, ... Lưu trữ dữ liệu bằng file csv và sqlite Xây dựng workflow bằng Apache Airflow
+- 1.Thu thập, xử lý và điều phối dữ liệu Sử dụng ngôn ngữ lập trình Python: cung cấp các công cụ mạnh mẽ cho việc thu thập và xử lý dữ liệu Thu thập dữ liệu từ các API miễn phí như footballAPI, Fantasy Premier League API, ... Lưu trữ dữ liệu bằng file csv và sqlite 
 - 2.Mô hình dự đoán Lựa chọn mô hình Poisson Regression vì các yếu tố: Phù hợp với bản chất của biến mục tiêu: Số bàn thắng trong bóng đá là các số nguyên không âm rời rạc (0, 1, 2, 3, …). Việc sử dụng Hồi quy tuyến tính (Linear Regression) thông thường có thể tạo ra giá trị số bàn thắng âm. Trong khi đó, Hồi quy Logistic (Logistic Regression) chỉ giải quyết bài toán phân loại nhị phân mà bỏ qua bản chất số đếm bàn thắng. Phân phối Poisson: đại diện chính xác cho xác suất xảy ra của số đếm bàn thắng trong khoảng thời gian cố định.
 - 3.Phân tích và trực quan dữ liệu Sử dụng powerBI là công cụ mạnh mẽ cho việc phân tích và trực quan hóa dữ liệu.
 # Thiết kế chương trình:
